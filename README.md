@@ -3,7 +3,7 @@
 <p align="left">
   <a href="https://arxiv.org/abs/2608.08557">📄 Paper</a>
   &nbsp; | &nbsp;
-  <a href="https://huggingface.co/collections/LockOnN/openvistool">🤗 Collection</a>
+  <a href="https://huggingface.co/collections/LockOnN/openvistool">🤗 HF Collection</a>
 </p>
 
 OpenVisTool is a data and training pipeline for tool-augmented visual agents.
